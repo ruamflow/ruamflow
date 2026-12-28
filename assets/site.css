@@ -257,3 +257,35 @@ footer { display: flex; justify-content: space-between; padding-block: clamp(3re
   .wish { width: min(100%, 19rem); }
   .wish span { font-size: .875rem; }
 }
+
+/* รายละเอียดสินค้าและบทความ */
+.mast, .banner { background: var(--ds-frame); color: var(--ds-on-primary); --focus: var(--ds-marker); }
+.reading { max-width: 46rem; overflow-wrap: anywhere; }
+.banner { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.banner h1 { font-size: clamp(2rem, 1rem + 3.5vw, 3.5rem); }
+.banner h1 + p { margin-top: 1rem; color: var(--ds-on-frame-muted); font-size: 1.1875rem; }
+.banner .button, .copy .button { margin-top: 1.75rem; white-space: normal; text-align: center; }
+.copy { padding-block: clamp(3rem, 6vw, 5rem); }
+.copy h2 { font-size: clamp(1.5rem, 1rem + 2vw, 2rem); margin-bottom: .75rem; }
+.copy section + section, .copy > h2 { margin-top: 2.5rem; }
+.copy details { padding-block: 1rem; border-bottom: 1px solid var(--ds-border); }
+.copy summary { cursor: pointer; font-weight: 600; }
+.copy details p { margin-top: .5rem; }
+.story, .more { text-underline-offset: .25em; font-weight: 600; }
+.story { color: var(--ds-primary); }
+.more { display: inline-block; margin-top: .75rem; }
+.soon .more { display: block; width: fit-content; margin-bottom: 1rem; }
+footer, .top { flex-wrap: wrap; gap: .5rem; }
+@media (max-width: 49rem) { nav .wide { display: none; } }
+@media (max-width: 23rem) {
+  .brand { font-size: 1rem; gap: .25rem; }
+  .brand img { width: 30px; height: 30px; }
+  .top .button, nav .lang { margin: 0; padding-inline: .5rem; font-size: 1rem; }
+}
+
+/* จองพื้นที่ปุ่มก่อนสคริปต์เริ่ม และไม่แสดงกองงานสองตำแหน่งระหว่างโหลด */
+@media (scripting: enabled) {
+  .intro [hidden] { display: inline-flex !important; visibility: hidden; }
+  .hero:not(.live) .rings { animation: reveal 0s 3s backwards; }
+  @keyframes reveal { from { visibility: hidden; } }
+}
