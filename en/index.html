@@ -1,0 +1,306 @@
+<!doctype html>
+<!-- สร้างด้วย scripts/build.mjs ให้แก้ที่ src/ -->
+<html lang="en" data-palette="ocean" data-mode="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RuamFlow: pharmacy, payroll and accounting software</title>
+    <meta
+      name="description"
+      content="RuamFlow makes pharmacy, payroll and accounting software for businesses in Thailand, with one branch or many."
+    />
+    <meta name="theme-color" content="#022f78" />
+    <link rel="canonical" href="https://ruamflow.github.io/ruamflow/en/" />
+    <link rel="alternate" hreflang="th" href="https://ruamflow.github.io/ruamflow/" />
+    <link rel="alternate" hreflang="en" href="https://ruamflow.github.io/ruamflow/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://ruamflow.github.io/ruamflow/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="RuamFlow: pharmacy, payroll and accounting software" />
+    <meta property="og:description" content="Software for businesses in Thailand, with one branch or many." />
+    <meta property="og:url" content="https://ruamflow.github.io/ruamflow/en/" />
+    <meta property="og:image" content="https://ruamflow.github.io/ruamflow/assets/og-en.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/ibm-plex-sans-thai-thai-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../assets/tokens.css" />
+    <link rel="stylesheet" href="../assets/fonts.css" />
+    <link rel="stylesheet" href="../assets/site.css" />
+    <script id="words" type="application/json">{"เทกองใหม่":"Tip it out again","จัดให้เข้าที่":"Sort it out","Amoxicillin มีตัวยาที่ลูกค้าบอกว่าแพ้":"Amoxicillin matches the allergy given","เอายานี้ออกจากบิล แล้วปรึกษาเภสัชกร":"Take it off the bill and ask the pharmacist","ยังรับเงินไม่ได้":"Payment blocked","Amoxicillin เป็นยาอันตราย":"Amoxicillin is a pharmacist-only drug","ให้เภสัชกรที่ลงเวรตรวจและใส่ PIN ก่อน":"The pharmacist on duty checks it and enters a PIN","รอเภสัชกรใส่ PIN":"Waiting for the pharmacist’s PIN","ยังไม่ได้ถามเรื่องแพ้ยา":"Allergies not asked yet","ถามคนใช้ยา แล้วให้เภสัชกรที่ลงเวรใส่ PIN":"Ask the patient, then the pharmacist on duty enters a PIN","บิล {n}":"Bill {n}","รอส่ง":"Waiting","ส่งแล้ว":"Sent","เน็ตหลุด":"Offline","ออนไลน์":"Online","ต่อเน็ตกลับ":"Reconnect","ลองตัดเน็ต":"Cut the internet","เน็ตหลุดแล้ว แต่ยังขายได้":"Offline, and still selling","ส่งบิลที่ค้าง {n} ใบแล้ว":"Waiting bills sent: {n}","{n} ชม.":"{n} hours","{n} นาที":"{n} min","{n} บาท":"{n} baht","สนใจ RuamFlow: {n}":"Interested in RuamFlow: {n}","ยังไม่ได้เลือกระบบ":"nothing picked yet","อยากให้ช่วย: {n}":"I would like to: {n}","จำนวนสาขา: {n}":"Branches: {n}","งานบัญชีที่กินเวลา: {n}":"Accounting jobs that take time: {n}","เพิ่มเติม: {n}":"More: {n}","สนใจ RuamFlow":"Interested in RuamFlow","โทร {n}":"Call {n}","คัดลอกแล้ว":"Copied","คัดลอกเองไม่ได้ เลือกข้อความไว้ให้แล้ว กดคัดลอกจากเครื่องของคุณ":"Could not copy. The message is selected, so you can copy it from your device."}</script>
+    <script src="../assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="hero" id="hero">
+      <header class="top wrap">
+        <a class="brand" href="#main">
+          <img src="../assets/logo/brand.svg" alt="" width="40" height="40" />
+          RuamFlow
+        </a>
+        <nav aria-label="Main menu">
+          <a class="wide" href="#pharmacy">Pharmacy</a>
+          <a class="wide" href="#hr">Payroll</a>
+          <a class="wide" href="#accounting">Accounting</a>
+          <a class="lang" id="lang" href="../" hreflang="th" lang="th">ไทย</a>
+          <a class="button second" href="#contact">Contact us</a>
+        </nav>
+      </header>
+      <main id="main">
+      <div class="intro wrap">
+        <h1><span>Work piles up daily.</span> <span>We sort it out.</span></h1>
+        <p>RuamFlow makes pharmacy, payroll and accounting software for businesses in Thailand.</p>
+        <div class="acts">
+          <button class="button bright" id="sort" type="button" hidden>Sort it out</button>
+          <a class="button second" href="#contact">Talk to us</a>
+          <span class="hint" id="hint" hidden>or pick one up and throw it</span>
+        </div>
+      </div>
+      <div class="rings">
+        <section class="ring" data-palette="mangosteen">
+          <ul class="bubbles" aria-label="Work that Pharmacy takes care of">
+            <li>Allergies</li>
+            <li>Offline</li>
+            <li>Stock count</li>
+            <li>On duty</li>
+            <li data-extra>Expired drugs</li>
+            <li data-extra>Goods in</li>
+            <li data-extra>Prices</li>
+          </ul>
+          <a href="#pharmacy"><strong>Pharmacy</strong><span>RuamFlow Pharmacy</span><em>In development</em></a>
+        </section>
+        <section class="ring" data-palette="sea">
+          <ul class="bubbles" aria-label="Work that Payroll takes care of">
+            <li>Overtime</li>
+            <li>Sick leave</li>
+            <li>Payslips</li>
+            <li>Pay advance</li>
+            <li data-extra>Late</li>
+            <li data-extra>Social security</li>
+            <li data-extra>Part-time</li>
+          </ul>
+          <a href="#hr"><strong>Payroll</strong><span>RuamFlow HR</span><em>Available</em></a>
+        </section>
+        <section class="ring ring-soon" data-palette="graphite">
+          <ul class="bubbles" aria-label="Work that Accounting takes care of">
+            <li>Tax</li>
+            <li>Money owed</li>
+            <li>Invoices</li>
+            <li>Receipts</li>
+            <li data-extra>Bank match</li>
+            <li data-extra>Bills to pay</li>
+            <li data-extra>Year end</li>
+          </ul>
+          <a href="#accounting"><strong>Accounting</strong><span>RuamFlow Accounting</span><em>Coming soon</em></a>
+        </section>
+      </div>
+      </main>
+    </div>
+
+    <div class="under under-hero">
+      <section class="product day" id="pharmacy" data-palette="mangosteen" aria-labelledby="pharmacy-title">
+        <div class="wrap">
+          <header class="lead">
+            <p class="name">
+              <img src="../assets/logo/pharmacy.svg" alt="" width="48" height="48" />
+              RuamFlow Pharmacy <span class="state">In development</span>
+            </p>
+            <h2 id="pharmacy-title">A day in the pharmacy</h2>
+          </header>
+          <div class="follow">
+            <div class="stage" aria-hidden="true">
+              <i class="sun" id="sun"></i>
+              <div class="till" id="till" data-step="0" data-net="on">
+                <div class="till-top"><b id="till-time">08:30</b><span>Checkout</span><span class="net" id="till-net">Online</span></div>
+                <div class="view" data-view="0">
+                  <p class="view-title">Pharmacist on duty</p>
+                  <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="keys"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></div>
+                  <p class="ok">On duty. Ready to sell</p>
+                </div>
+                <div class="view" data-view="1">
+                  <div class="row"><span>Amoxicillin 500 mg<small>1 strip (10 capsules)</small></span><b>45.00</b></div>
+                  <div class="row"><span>Paracetamol 500 mg<small>2 strips (20 tablets)</small></span><b>30.00</b></div>
+                  <div class="row total"><span>Total</span><b>75.00</b></div>
+                  <div class="notice" data-tone="danger" id="till-notice"><strong></strong><span></span></div>
+                  <p class="pay" id="till-pay"></p>
+                </div>
+                <div class="view" data-view="2">
+                  <p class="view-title" id="bills-title">Today’s bills</p>
+                  <ol class="bills" id="bills"></ol>
+                </div>
+                <div class="view" data-view="3">
+                  <p class="view-title">Paracetamol 500 mg</p>
+                  <div class="lot" style="--left: 18%"><span>Lot A230<small>Expired Nov 2026</small></span><em data-tone="danger">Expired, not used</em></div>
+                  <div class="lot" style="--left: 46%"><span>Lot B118<small>Expires Feb 2027</small></span><em data-tone="warning">Use this first</em></div>
+                  <div class="lot" style="--left: 92%"><span>Lot C207<small>Expires Aug 2028</small></span><em>Next in line</em></div>
+                </div>
+              </div>
+            </div>
+            <ol class="steps">
+              <li data-time="08:30">
+                <time>08:30</time>
+                <h3>Opening up, pharmacist on duty</h3>
+                <p>Pharmacists enter their own PIN, so every bill has a name behind it. With no pharmacist on duty, pharmacist-only drugs cannot be paid for.</p>
+              </li>
+              <li data-time="11:20">
+                <time>11:20</time>
+                <h3>A customer mentions an allergy</h3>
+                <p>The answer is checked against the ingredients in the cart, before any money changes hands.</p>
+                <fieldset class="pick">
+                  <legend>Try another answer</legend>
+                  <label><input type="radio" name="allergy" value="yes" checked /><span>Allergic to penicillin</span></label>
+                  <label><input type="radio" name="allergy" value="no" /><span>No allergies</span></label>
+                  <label><input type="radio" name="allergy" value="unasked" /><span>Not asked yet</span></label>
+                </fieldset>
+                <p class="told" id="allergy-told" role="status"></p>
+              </li>
+              <li data-time="14:05">
+                <time>14:05</time>
+                <h3>The internet drops, the shop keeps selling</h3>
+                <p>Bills stay on the till, then send themselves when the connection returns.</p>
+                <button class="button bright" id="net" type="button">Cut the internet</button>
+                <p class="told" id="net-told" role="status"></p>
+              </li>
+              <li data-time="18:40">
+                <time>18:40</time>
+                <h3>Which lot goes first</h3>
+                <p>The lot closest to its expiry date is used first, and expired lots are left out. All data stays on machines the pharmacy looks after.</p>
+              </li>
+            </ol>
+          </div>
+          <p class="note">Simulated screens with made-up data and prices</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="under" data-palette="mangosteen">
+      <section class="product" id="hr" data-palette="sea" aria-labelledby="hr-title">
+        <div class="wrap">
+          <header class="lead">
+            <p class="name">
+              <img src="../assets/logo/hr.svg" alt="" width="48" height="48" />
+              RuamFlow HR <span class="state">Available</span>
+            </p>
+            <h2 id="hr-title">Run a payslip yourself</h2>
+          </header>
+          <div class="split">
+            <form class="sliders" id="pay-form">
+              <label><span>Overtime <output id="ot-out">8 hours</output></span><input type="range" id="ot" min="0" max="40" value="8" /></label>
+              <label><span>Late <output id="late-out">0 min</output></span><input type="range" id="late" min="0" max="120" step="5" value="0" /></label>
+              <label><span>Pay advance <output id="advance-out">2,000 baht</output></span><input type="range" id="advance" min="0" max="5000" step="500" value="2000" /></label>
+              <p class="note">Made-up figures: overtime 93.75 baht an hour, 1 baht off per minute late, 500 baht bonus for never being late</p>
+            </form>
+            <div>
+              <fieldset class="pick">
+                <legend>Payslip language</legend>
+                <label><input type="radio" name="slip-lang" value="th" /><span lang="th">ไทย</span></label>
+                <label><input type="radio" name="slip-lang" value="en" /><span lang="en">English</span></label>
+                <label><input type="radio" name="slip-lang" value="my" /><span lang="my">မြန်မာ</span></label>
+              </fieldset>
+              <div class="slip" id="slip">
+                <h3 data-word="title"></h3>
+                <table>
+                  <tbody>
+                    <tr><td data-word="salary"></td><td class="num">15,000.00</td></tr>
+                    <tr><td data-word="ot"></td><td class="num" id="v-ot"></td></tr>
+                    <tr><td data-word="bonus"></td><td class="num" id="v-bonus"></td></tr>
+                    <tr class="sum"><td data-word="sso"></td><td class="num">−750.00</td></tr>
+                    <tr><td data-word="late"></td><td class="num" id="v-late"></td></tr>
+                    <tr><td data-word="advance"></td><td class="num" id="v-advance"></td></tr>
+                  </tbody>
+                  <tfoot>
+                    <tr><th scope="row" data-word="net"></th><td class="num" id="v-net"></td></tr>
+                  </tfoot>
+                </table>
+              </div>
+            </div>
+          </div>
+          <dl>
+            <div><dt>Everything in one run</dt><dd>Includes provident fund, withholding tax, leave and staff loans</dd></div>
+            <div><dt>Full-time and part-time</dt><dd>Hours and pay are handled to suit each kind of contract</dd></div>
+            <div><dt>Many companies, many branches</dt><dd>You decide who can see which branch</dd></div>
+          </dl>
+        </div>
+      </section>
+    </div>
+
+    <section class="soon" id="accounting" data-palette="graphite" aria-labelledby="accounting-title">
+      <div class="wrap split">
+        <div>
+          <p class="name">
+            <img src="../assets/logo/accounting.svg" alt="" width="48" height="48" />
+            RuamFlow Accounting <span class="state">Coming soon</span>
+          </p>
+          <h2 id="accounting-title">This circle is empty. Help us fill it</h2>
+          <p>Which accounting jobs take most of your time? Pick as many as you like. Your answers help us choose what to build first.</p>
+          <div class="pick" role="group" aria-label="Time-consuming accounting jobs">
+            <label><input type="checkbox" form="contact-form" name="work" value="Tax invoices" /><span>Tax invoices</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="Chasing payments" /><span>Chasing payments</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="Matching the bank" /><span>Matching the bank</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="Filing tax" /><span>Filing tax</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="Sending papers to the accountant" /><span>Sending papers to the accountant</span></label>
+          </div>
+          <a class="button" href="#contact" id="soon-send">Send my answers</a>
+        </div>
+        <div class="wish" id="wish" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ช่องทางติดต่ออยู่ที่นี่ที่เดียว: data-line = รหัส LINE OA เช่น @ruamflow, data-email, data-phone
+         ช่องที่ว่างจะไม่แสดงปุ่ม ก่อนเปิดเว็บต้องมีอย่างน้อยหนึ่งช่อง (node scripts/check.mjs ตรวจให้) -->
+    <section class="contact" id="contact" data-line="" data-email="somprasong.damyos@gmail.com" data-phone="" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <form id="contact-form">
+          <h2 id="contact-title">Talk to us</h2>
+          <p>Pick what interests you and we draft the message. You press send.</p>
+          <fieldset class="pick">
+            <legend>Which software?</legend>
+            <label><input type="checkbox" name="system" value="Pharmacy" /><span>Pharmacy</span></label>
+            <label><input type="checkbox" name="system" value="Payroll" /><span>Payroll</span></label>
+            <label><input type="checkbox" name="system" id="want-accounting" value="Accounting" /><span>Accounting</span></label>
+            <label><input type="checkbox" name="system" value="Something else" /><span>Something else</span></label>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>What would you like?</legend>
+            <label><input type="radio" name="want" value="See a demo" checked /><span>See a demo</span></label>
+            <label><input type="radio" name="want" value="Ask about price" /><span>Ask about price</span></label>
+            <label><input type="radio" name="want" value="Get advice first" /><span>Get advice first</span></label>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>How many branches?</legend>
+            <label><input type="radio" name="branches" value="1 branch" checked /><span>1 branch</span></label>
+            <label><input type="radio" name="branches" value="2–5 branches" /><span>2–5 branches</span></label>
+            <label><input type="radio" name="branches" value="More than 5" /><span>More than 5</span></label>
+          </fieldset>
+          <label class="field">
+            <span>Tell us more (optional)</span>
+            <textarea name="more" rows="3" maxlength="400"></textarea>
+          </label>
+        </form>
+
+        <div class="letter">
+          <h3 id="draft-title">Your message</h3>
+          <p class="to" id="to" hidden>To <b></b></p>
+          <output id="draft" form="contact-form" aria-labelledby="draft-title"></output>
+          <div class="send">
+            <a class="button" id="send-line" hidden target="_blank" rel="noopener">Send on LINE</a>
+            <a class="button" id="send-gmail" hidden target="_blank" rel="noopener">Write in Gmail</a>
+            <a class="button second" id="send-email" hidden>Open email app</a>
+            <a class="button second" id="send-phone" hidden>Call</a>
+            <button class="button second" id="copy" type="button">Copy message</button>
+          </div>
+          <p id="sent" role="status"></p>
+          <p class="note">The message stays on your device until you send it. This site has no cookies.</p>
+        </div>
+      </div>
+      <footer class="wrap"><span>© 2026 RuamFlow</span><a href="#hero">Back to top</a></footer>
+    </section>
+  </body>
+</html>

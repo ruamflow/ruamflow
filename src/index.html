@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="{{lang}}" data-palette="ocean" data-mode="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>[[RuamFlow ระบบร้านขายยา เงินเดือน และบัญชี]]</title>
+    <meta
+      name="description"
+      content="[[RuamFlow (รวมโฟลว์) ทำระบบร้านขายยา ระบบเงินเดือน และระบบบัญชีสำหรับกิจการไทย ใช้ได้ทั้งร้านเดียวและหลายสาขา]]"
+    />
+    <meta name="theme-color" content="#022f78" />
+    <link rel="canonical" href="{{site}}{{path}}" />
+    <link rel="alternate" hreflang="th" href="{{site}}" />
+    <link rel="alternate" hreflang="en" href="{{site}}en/" />
+    <link rel="alternate" hreflang="x-default" href="{{site}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="{{locale}}" />
+    <meta property="og:title" content="[[RuamFlow ระบบร้านขายยา เงินเดือน และบัญชี]]" />
+    <meta property="og:description" content="[[ระบบงานสำหรับกิจการไทย ใช้ได้ทั้งร้านเดียวและหลายสาขา]]" />
+    <meta property="og:url" content="{{site}}{{path}}" />
+    <meta property="og:image" content="{{site}}assets/og{{suffix}}.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="{{root}}assets/fonts/ibm-plex-sans-thai-thai-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="{{root}}assets/tokens.css" />
+    <link rel="stylesheet" href="{{root}}assets/fonts.css" />
+    <link rel="stylesheet" href="{{root}}assets/site.css" />
+    <script id="words" type="application/json">{{words}}</script>
+    <script src="{{root}}assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">[[ข้ามไปเนื้อหา]]</a>
+
+    <div class="hero" id="hero">
+      <header class="top wrap">
+        <a class="brand" href="#main">
+          <img src="{{root}}assets/logo/brand.svg" alt="" width="40" height="40" />
+          RuamFlow
+        </a>
+        <nav aria-label="[[เมนูหลัก]]">
+          <a class="wide" href="#pharmacy">[[ร้านขายยา]]</a>
+          <a class="wide" href="#hr">[[เงินเดือน]]</a>
+          <a class="wide" href="#accounting">[[บัญชี]]</a>
+          <a class="lang" id="lang" href="{{other}}" hreflang="{{otherLang}}" lang="{{otherLang}}">{{otherName}}</a>
+          <a class="button second" href="#contact">[[ติดต่อเรา]]</a>
+        </nav>
+      </header>
+      <main id="main">
+      <div class="intro wrap">
+        <h1><span>[[งานกองอยู่ทุกวัน]]</span> <span>[[เราช่วยจัดให้เข้าที่]]</span></h1>
+        <p>[[RuamFlow (รวมโฟลว์) ทำระบบร้านขายยา ระบบเงินเดือน และระบบบัญชี สำหรับกิจการไทย]]</p>
+        <div class="acts">
+          <button class="button bright" id="sort" type="button" hidden>[[จัดให้เข้าที่]]</button>
+          <a class="button second" href="#contact">[[คุยกับเรา]]</a>
+          <span class="hint" id="hint" hidden>[[หรือลองจับโยนดู]]</span>
+        </div>
+      </div>
+      <div class="rings">
+        <section class="ring" data-palette="mangosteen">
+          <ul class="bubbles" aria-label="[[งานที่ร้านขายยาช่วยดูแล]]">
+            <li>[[แพ้ยา]]</li>
+            <li>[[เน็ตหลุด]]</li>
+            <li>[[นับสต็อก]]</li>
+            <li>[[ลงเวร]]</li>
+            <li data-extra>[[ยาหมดอายุ]]</li>
+            <li data-extra>[[รับของเข้า]]</li>
+            <li data-extra>[[ราคายา]]</li>
+          </ul>
+          <a href="#pharmacy"><strong>[[ร้านขายยา]]</strong><span>RuamFlow Pharmacy</span><em>[[กำลังพัฒนา]]</em></a>
+        </section>
+        <section class="ring" data-palette="sea">
+          <ul class="bubbles" aria-label="[[งานที่เงินเดือนช่วยดูแล]]">
+            <li>[[โอที]]</li>
+            <li>[[ลาป่วย]]</li>
+            <li>[[สลิป]]</li>
+            <li>[[เบิกเงิน]]</li>
+            <li data-extra>[[มาสาย]]</li>
+            <li data-extra>[[ประกันสังคม]]</li>
+            <li data-extra>[[พาร์ตไทม์]]</li>
+          </ul>
+          <a href="#hr"><strong>[[เงินเดือน]]</strong><span>RuamFlow HR</span><em>[[พร้อมใช้]]</em></a>
+        </section>
+        <section class="ring ring-soon" data-palette="graphite">
+          <ul class="bubbles" aria-label="[[งานที่บัญชีช่วยดูแล]]">
+            <li>[[ภาษี]]</li>
+            <li>[[ลูกหนี้]]</li>
+            <li>[[ใบกำกับ]]</li>
+            <li>[[ใบเสร็จ]]</li>
+            <li data-extra>[[กระทบยอด]]</li>
+            <li data-extra>[[เจ้าหนี้]]</li>
+            <li data-extra>[[ปิดงบ]]</li>
+          </ul>
+          <a href="#accounting"><strong>[[บัญชี]]</strong><span>RuamFlow Accounting</span><em>[[เร็ว ๆ นี้]]</em></a>
+        </section>
+      </div>
+      </main>
+    </div>
+
+    <div class="under under-hero">
+      <section class="product day" id="pharmacy" data-palette="mangosteen" aria-labelledby="pharmacy-title">
+        <div class="wrap">
+          <header class="lead">
+            <p class="name">
+              <img src="{{root}}assets/logo/pharmacy.svg" alt="" width="48" height="48" />
+              RuamFlow Pharmacy <span class="state">[[กำลังพัฒนา]]</span>
+            </p>
+            <h2 id="pharmacy-title">[[หนึ่งวันในร้านยา]]</h2>
+          </header>
+          <div class="follow">
+            <div class="stage" aria-hidden="true">
+              <i class="sun" id="sun"></i>
+              <div class="till" id="till" data-step="0" data-net="on">
+                <div class="till-top"><b id="till-time">08:30</b><span>[[หน้าขาย]]</span><span class="net" id="till-net">[[ออนไลน์]]</span></div>
+                <div class="view" data-view="0">
+                  <p class="view-title">[[เภสัชกรลงเวร]]</p>
+                  <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div class="keys"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></div>
+                  <p class="ok">[[ลงเวรแล้ว พร้อมขาย]]</p>
+                </div>
+                <div class="view" data-view="1">
+                  <div class="row"><span>Amoxicillin 500 mg<small>[[1 แผง (10 แคปซูล)]]</small></span><b>45.00</b></div>
+                  <div class="row"><span>Paracetamol 500 mg<small>[[2 แผง (20 เม็ด)]]</small></span><b>30.00</b></div>
+                  <div class="row total"><span>[[รวม]]</span><b>75.00</b></div>
+                  <div class="notice" data-tone="danger" id="till-notice"><strong></strong><span></span></div>
+                  <p class="pay" id="till-pay"></p>
+                </div>
+                <div class="view" data-view="2">
+                  <p class="view-title" id="bills-title">[[บิลวันนี้]]</p>
+                  <ol class="bills" id="bills"></ol>
+                </div>
+                <div class="view" data-view="3">
+                  <p class="view-title">Paracetamol 500 mg</p>
+                  <div class="lot" style="--left: 18%"><span>[[ล็อต A230]]<small>[[หมดอายุ พ.ย. 2569]]</small></span><em data-tone="danger">[[หมดอายุแล้ว ไม่ตัด]]</em></div>
+                  <div class="lot" style="--left: 46%"><span>[[ล็อต B118]]<small>[[หมดอายุ ก.พ. 2570]]</small></span><em data-tone="warning">[[ตัดล็อตนี้ก่อน]]</em></div>
+                  <div class="lot" style="--left: 92%"><span>[[ล็อต C207]]<small>[[หมดอายุ ส.ค. 2571]]</small></span><em>[[รอคิว]]</em></div>
+                </div>
+              </div>
+            </div>
+            <ol class="steps">
+              <li data-time="08:30">
+                <time>08:30</time>
+                <h3>[[เปิดร้าน เภสัชกรลงเวร]]</h3>
+                <p>[[ใส่ PIN ของตัวเอง ระบบจะรู้ว่าใครรับผิดชอบบิลไหน ถ้าไม่มีเภสัชกรลงเวร ยาอันตรายจะยังรับเงินไม่ได้]]</p>
+              </li>
+              <li data-time="11:20">
+                <time>11:20</time>
+                <h3>[[ลูกค้าบอกว่าแพ้ยา]]</h3>
+                <p>[[ระบบเทียบคำตอบกับตัวยาในตะกร้า แล้วบอกก่อนรับเงิน]]</p>
+                <fieldset class="pick">
+                  <legend>[[ลองเปลี่ยนคำตอบ]]</legend>
+                  <label><input type="radio" name="allergy" value="yes" checked /><span>[[แพ้เพนิซิลลิน]]</span></label>
+                  <label><input type="radio" name="allergy" value="no" /><span>[[ไม่แพ้ยา]]</span></label>
+                  <label><input type="radio" name="allergy" value="unasked" /><span>[[ยังไม่ได้ถาม]]</span></label>
+                </fieldset>
+                <p class="told" id="allergy-told" role="status"></p>
+              </li>
+              <li data-time="14:05">
+                <time>14:05</time>
+                <h3>[[เน็ตหลุด แต่ร้านไม่หยุด]]</h3>
+                <p>[[บิลเก็บไว้ในเครื่องก่อน เมื่อเน็ตกลับมาจะส่งเข้าระบบเอง]]</p>
+                <button class="button bright" id="net" type="button">[[ลองตัดเน็ต]]</button>
+                <p class="told" id="net-told" role="status"></p>
+              </li>
+              <li data-time="18:40">
+                <time>18:40</time>
+                <h3>[[หยิบล็อตไหนก่อน]]</h3>
+                <p>[[ระบบเลือกล็อตที่ใกล้หมดอายุให้ก่อน และไม่ตัดล็อตที่หมดอายุแล้ว ข้อมูลทั้งหมดอยู่บนเครื่องที่ร้านดูแลเอง]]</p>
+              </li>
+            </ol>
+          </div>
+          <p class="note">[[ภาพจำลอง ข้อมูลและราคาสมมติ]]</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="under" data-palette="mangosteen">
+      <section class="product" id="hr" data-palette="sea" aria-labelledby="hr-title">
+        <div class="wrap">
+          <header class="lead">
+            <p class="name">
+              <img src="{{root}}assets/logo/hr.svg" alt="" width="48" height="48" />
+              RuamFlow HR <span class="state">[[พร้อมใช้]]</span>
+            </p>
+            <h2 id="hr-title">[[ลองคิดเงินเดือนดู]]</h2>
+          </header>
+          <div class="split">
+            <form class="sliders" id="pay-form">
+              <label><span>[[ล่วงเวลา]] <output id="ot-out">[[8 ชม.]]</output></span><input type="range" id="ot" min="0" max="40" value="8" /></label>
+              <label><span>[[มาสาย]] <output id="late-out">[[0 นาที]]</output></span><input type="range" id="late" min="0" max="120" step="5" value="0" /></label>
+              <label><span>[[เบิกล่วงหน้า]] <output id="advance-out">[[2,000 บาท]]</output></span><input type="range" id="advance" min="0" max="5000" step="500" value="2000" /></label>
+              <p class="note">[[ตัวเลขสมมติ โอทีชั่วโมงละ 93.75 บาท สายหักนาทีละ 1 บาท เบี้ยขยัน 500 บาทถ้าไม่สาย]]</p>
+            </form>
+            <div>
+              <fieldset class="pick">
+                <legend>[[ภาษาในสลิป]]</legend>
+                <label><input type="radio" name="slip-lang" value="th" /><span lang="th">ไทย</span></label>
+                <label><input type="radio" name="slip-lang" value="en" /><span lang="en">English</span></label>
+                <label><input type="radio" name="slip-lang" value="my" /><span lang="my">မြန်မာ</span></label>
+              </fieldset>
+              <div class="slip" id="slip">
+                <h3 data-word="title"></h3>
+                <table>
+                  <tbody>
+                    <tr><td data-word="salary"></td><td class="num">15,000.00</td></tr>
+                    <tr><td data-word="ot"></td><td class="num" id="v-ot"></td></tr>
+                    <tr><td data-word="bonus"></td><td class="num" id="v-bonus"></td></tr>
+                    <tr class="sum"><td data-word="sso"></td><td class="num">−750.00</td></tr>
+                    <tr><td data-word="late"></td><td class="num" id="v-late"></td></tr>
+                    <tr><td data-word="advance"></td><td class="num" id="v-advance"></td></tr>
+                  </tbody>
+                  <tfoot>
+                    <tr><th scope="row" data-word="net"></th><td class="num" id="v-net"></td></tr>
+                  </tfoot>
+                </table>
+              </div>
+            </div>
+          </div>
+          <dl>
+            <div><dt>[[ครบในรอบเดียว]]</dt><dd>[[รวมกองทุนสำรองเลี้ยงชีพ ภาษีหัก ณ ที่จ่าย วันลา และเงินกู้พนักงาน]]</dd></div>
+            <div><dt>[[ประจำและพาร์ตไทม์]]</dt><dd>[[บันทึกเวลาและจ่ายเงินแยกตามแบบการจ้าง]]</dd></div>
+            <div><dt>[[หลายบริษัท หลายสาขา]]</dt><dd>[[กำหนดได้ว่าใครเห็นข้อมูลของสาขาไหน]]</dd></div>
+          </dl>
+        </div>
+      </section>
+    </div>
+
+    <section class="soon" id="accounting" data-palette="graphite" aria-labelledby="accounting-title">
+      <div class="wrap split">
+        <div>
+          <p class="name">
+            <img src="{{root}}assets/logo/accounting.svg" alt="" width="48" height="48" />
+            RuamFlow Accounting <span class="state">[[เร็ว ๆ นี้]]</span>
+          </p>
+          <h2 id="accounting-title">[[วงนี้ยังว่าง ช่วยเราเติม]]</h2>
+          <p>[[งานบัญชีส่วนไหนกินเวลาคุณที่สุด เลือกได้หลายข้อ คำตอบจะช่วยกำหนดว่าเราทำส่วนไหนก่อน]]</p>
+          <div class="pick" role="group" aria-label="[[งานบัญชีที่กินเวลา]]">
+            <label><input type="checkbox" form="contact-form" name="work" value="[[ใบกำกับภาษี]]" /><span>[[ใบกำกับภาษี]]</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="[[ตามหนี้ลูกค้า]]" /><span>[[ตามหนี้ลูกค้า]]</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="[[กระทบยอดธนาคาร]]" /><span>[[กระทบยอดธนาคาร]]</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="[[ยื่นภาษี]]" /><span>[[ยื่นภาษี]]</span></label>
+            <label><input type="checkbox" form="contact-form" name="work" value="[[ส่งสำนักงานบัญชี]]" /><span>[[ส่งสำนักงานบัญชี]]</span></label>
+          </div>
+          <a class="button" href="#contact" id="soon-send">[[ส่งคำตอบ]]</a>
+        </div>
+        <div class="wish" id="wish" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ช่องทางติดต่ออยู่ที่นี่ที่เดียว: data-line = รหัส LINE OA เช่น @ruamflow, data-email, data-phone
+         ช่องที่ว่างจะไม่แสดงปุ่ม ก่อนเปิดเว็บต้องมีอย่างน้อยหนึ่งช่อง (node scripts/check.mjs ตรวจให้) -->
+    <section class="contact" id="contact" data-line="" data-email="somprasong.damyos@gmail.com" data-phone="" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <form id="contact-form">
+          <h2 id="contact-title">[[คุยกับเรา]]</h2>
+          <p>[[เลือกสิ่งที่สนใจ เราจะร่างข้อความให้ คุณเป็นคนกดส่งเอง]]</p>
+          <fieldset class="pick">
+            <legend>[[สนใจระบบไหน]]</legend>
+            <label><input type="checkbox" name="system" value="[[ร้านขายยา]]" /><span>[[ร้านขายยา]]</span></label>
+            <label><input type="checkbox" name="system" value="[[เงินเดือน]]" /><span>[[เงินเดือน]]</span></label>
+            <label><input type="checkbox" name="system" id="want-accounting" value="[[บัญชี]]" /><span>[[บัญชี]]</span></label>
+            <label><input type="checkbox" name="system" value="[[ระบบอื่น]]" /><span>[[ระบบอื่น]]</span></label>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>[[อยากให้เราช่วยอะไร]]</legend>
+            <label><input type="radio" name="want" value="[[ขอดูระบบ]]" checked /><span>[[ขอดูระบบ]]</span></label>
+            <label><input type="radio" name="want" value="[[สอบถามราคา]]" /><span>[[สอบถามราคา]]</span></label>
+            <label><input type="radio" name="want" value="[[ปรึกษาก่อน]]" /><span>[[ปรึกษาก่อน]]</span></label>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>[[มีกี่สาขา]]</legend>
+            <label><input type="radio" name="branches" value="[[1 สาขา]]" checked /><span>[[1 สาขา]]</span></label>
+            <label><input type="radio" name="branches" value="[[2–5 สาขา]]" /><span>[[2–5 สาขา]]</span></label>
+            <label><input type="radio" name="branches" value="[[มากกว่า 5 สาขา]]" /><span>[[มากกว่า 5 สาขา]]</span></label>
+          </fieldset>
+          <label class="field">
+            <span>[[เล่าเพิ่ม (ไม่บังคับ)]]</span>
+            <textarea name="more" rows="3" maxlength="400"></textarea>
+          </label>
+        </form>
+
+        <div class="letter">
+          <h3 id="draft-title">[[ข้อความของคุณ]]</h3>
+          <p class="to" id="to" hidden>[[ถึง]] <b></b></p>
+          <output id="draft" form="contact-form" aria-labelledby="draft-title"></output>
+          <div class="send">
+            <a class="button" id="send-line" hidden target="_blank" rel="noopener">[[ส่งทาง LINE]]</a>
+            <a class="button" id="send-gmail" hidden target="_blank" rel="noopener">[[เขียนใน Gmail]]</a>
+            <a class="button second" id="send-email" hidden>[[เปิดแอปอีเมล]]</a>
+            <a class="button second" id="send-phone" hidden>[[โทร]]</a>
+            <button class="button second" id="copy" type="button">[[คัดลอกข้อความ]]</button>
+          </div>
+          <p id="sent" role="status"></p>
+          <p class="note">[[ข้อความอยู่ในเครื่องคุณจนกว่าคุณจะกดส่ง เว็บนี้ไม่มีคุกกี้]]</p>
+        </div>
+      </div>
+      <footer class="wrap"><span>© 2026 RuamFlow</span><a href="#hero">[[กลับขึ้นบน]]</a></footer>
+    </section>
+  </body>
+</html>
