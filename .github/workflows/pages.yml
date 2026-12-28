@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node scripts/check.mjs
-      - run: mkdir site && cp -r index.html en 404.html favicon.svg assets site/
+      - run: mkdir site && cp -r index.html en pharmacy hr accounting blog sitemap.xml google503073c8b9361f2b.html 404.html favicon.svg assets site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
