@@ -1,0 +1,155 @@
+/* หน้าเว็บ RuamFlow · สี ฟอนต์ และมุมมาจาก tokens.css ของชุดออกแบบกลาง */
+*, ::before, ::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--ds-surface); color: var(--ds-ink);
+  font: 400 1.0625rem/1.75 var(--ds-font-body); overflow-x: clip;
+}
+h1, h2, h3, p, dl, dd, ul, fieldset, table { margin: 0; padding: 0; }
+h1, h2, h3, dt, legend, strong, .button, .brand, nav, .name, .pick, .num, th, .pay { font-family: var(--ds-font-head); }
+h1, h2 { font-weight: 700; line-height: 1.25; text-wrap: balance; }
+h2 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem); }
+p, dd { text-wrap: pretty; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--focus, var(--ds-focus)); outline-offset: 3px; border-radius: var(--ds-radius-xs); }
+section[id] { scroll-margin-top: 1rem; }
+.wrap { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
+.skip { position: absolute; left: -99rem; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 9; background: var(--ds-surface); padding: .5rem 1rem; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2.875rem; padding: .25rem 1.25rem;
+  border: 1px solid var(--ds-primary); border-radius: var(--ds-radius-control);
+  background: var(--ds-primary); color: var(--ds-on-primary);
+  font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: background var(--ds-dur-fast);
+}
+.button:hover { background: var(--ds-primary-hover); }
+.button.second { background: transparent; border-color: var(--ds-control); color: var(--ds-ink); }
+.button.second:hover { background: var(--ds-primary-subtle); }
+[hidden] { display: none !important; }
+
+/* แถบบน */
+.top { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; }
+.brand { display: flex; align-items: center; gap: .625rem; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+nav { display: flex; align-items: center; gap: .25rem; font-weight: 500; }
+nav .wide { padding: .625rem .875rem; text-decoration: none; }
+nav .wide:hover { text-decoration: underline; text-underline-offset: .3em; }
+nav .button { margin-left: .5rem; }
+
+/* วงกลมต่อกัน: หนึ่งวงคือหนึ่งระบบ */
+.hero { container-type: inline-size; padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3rem, 7vw, 6rem); }
+.hero h1 { font-size: clamp(2.25rem, 1.2rem + 4.4vw, 4rem); line-height: 1.2; }
+.hero h1 span { display: inline-block; }
+.hero > p { max-width: 38rem; margin-top: 1rem; font-size: 1.1875rem; color: var(--ds-ink-muted); }
+.chain { position: relative; height: 43cqw; margin-top: 2rem; list-style: none; }
+.ring { position: absolute; left: var(--x); top: var(--y); width: var(--d); height: var(--d); }
+.ring:nth-child(1) { --x: 0cqw; --y: 0cqw; --d: 40cqw; }
+.ring:nth-child(2) { --x: 33.5cqw; --y: 4.5cqw; --d: 38cqw; --px: 0cqw; --py: 0cqw; --pd: 40cqw; }
+.ring:nth-child(3) { --x: 67cqw; --y: 1cqw; --d: 32cqw; }
+.ring a {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 100%; height: 100%; padding: 8%; overflow: hidden; border-radius: 50%; text-align: center; text-decoration: none;
+  color: var(--ds-logo-ink); background: linear-gradient(150deg, var(--ds-logo-mid), var(--ds-logo-side) 72%);
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--ds-logo-rim) 45%, transparent);
+}
+/* ส่วนที่ทับกันมองทะลุเห็นวงก่อนหน้า แบบเดียวกับโลโก้ */
+.ring:nth-child(2) a::before {
+  content: ""; position: absolute; left: calc(var(--px) - var(--x)); top: calc(var(--py) - var(--y));
+  width: var(--pd); height: var(--pd); border-radius: 50%; background: var(--ds-logo-rim); opacity: .42;
+}
+.ring a > * { position: relative; }
+.ring svg { width: 24%; height: auto; margin-bottom: 1rem; transition: transform var(--ds-dur-slow) var(--ds-ease); }
+.ring a:hover svg { transform: scale(1.12); }
+.ring strong { font-size: clamp(1.375rem, 3cqw, 2rem); font-weight: 700; line-height: 1.3; }
+.ring em {
+  margin-top: 1rem; padding: .125rem .875rem; border-radius: 99rem; font: 600 .9375rem/1.8 var(--ds-font-head);
+  background: var(--ds-surface); color: var(--ds-logo-side);
+}
+.ring-soon a { color: var(--ds-ink); background: none; box-shadow: none; border: 3px dashed var(--ds-control); }
+.ring-soon em { background: var(--ds-primary-subtle); color: var(--ds-on-primary-subtle); }
+@media (prefers-reduced-motion: no-preference) {
+  .ring { animation: merge 1s var(--ds-ease) backwards; }
+  .ring:nth-child(1) { --from: -7cqw; }
+  .ring:nth-child(2) { --from: 5cqw; }
+  .ring:nth-child(3) { --from: 12cqw; }
+  @keyframes merge { from { translate: var(--from) 0; opacity: 0; } }
+}
+
+/* แต่ละระบบ: พื้นสีประจำของตัวเอง */
+.product { --focus: var(--ds-marker); padding-block: clamp(4rem, 9vw, 7.5rem); background: var(--ds-frame); color: var(--ds-on-primary); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: clamp(2.5rem, 7vw, 6rem); align-items: center; }
+.flip { grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); }
+.flip > :first-child { order: 1; }
+.name { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-bottom: 1.25rem; font-size: 1.125rem; font-weight: 600; }
+.state { padding: 0 .75rem; border: 1px solid currentColor; border-radius: 99rem; font-size: .9375rem; font-weight: 500; }
+.product dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.75rem 2.25rem; margin-top: 2.25rem; }
+dt { font-size: 1.125rem; font-weight: 600; }
+.product dd { color: var(--ds-on-frame-muted); }
+
+.pick { border: 0; min-width: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.pick legend { margin-bottom: .5rem; font-weight: 600; }
+.pick label { position: relative; cursor: pointer; }
+.pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pick span {
+  display: flex; align-items: center; min-height: 2.75rem; padding: .125rem 1rem; border: 1px solid var(--ds-control);
+  border-radius: 99rem; font-weight: 500; font-size: 1rem; transition: background var(--ds-dur-fast);
+}
+.pick label:hover span { background: var(--ds-primary-subtle); }
+.pick input:checked + span { background: var(--ds-primary); border-color: var(--ds-primary); color: var(--ds-on-primary); }
+.pick input:focus-visible + span { outline: 3px solid var(--focus, var(--ds-focus)); outline-offset: 2px; }
+.product .pick span { border-color: var(--ds-on-frame-muted); }
+.product .pick label:hover span { background: var(--ds-frame-hover); }
+.product .pick input:checked + span { background: var(--ds-marker); border-color: var(--ds-marker); color: var(--ds-on-accent); }
+
+.screen { margin-top: 1.25rem; padding: 1.25rem; border-radius: var(--ds-radius-shell); background: var(--ds-surface); color: var(--ds-ink); }
+.screen h3 { font-size: 1.125rem; }
+.screen table { width: 100%; border-collapse: collapse; }
+.screen td, .screen th { padding: .5rem 0; border-bottom: 1px solid var(--ds-border); text-align: left; vertical-align: top; font-size: 1rem; line-height: 1.5; }
+.screen th { font-weight: 600; }
+.screen small { display: block; color: var(--ds-ink-muted); font-size: .875rem; }
+.screen .num { padding-left: 1rem; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.screen .sum > * { border-bottom-color: var(--ds-control); font-weight: 600; }
+.screen tfoot > tr > * { border: 0; padding-top: .75rem; font-size: 1.25rem; font-weight: 700; }
+.notice { display: grid; margin-top: .75rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: var(--ds-radius-control); background: var(--fill); color: var(--text); font-size: .9375rem; line-height: 1.6; min-height: 5.5rem; align-content: center; }
+.notice[data-tone="danger"] { --fill: var(--ds-danger-subtle); --line: var(--ds-danger-line); --text: var(--ds-on-danger-subtle); }
+.notice[data-tone="warning"] { --fill: var(--ds-warning-subtle); --line: var(--ds-warning-line); --text: var(--ds-on-warning-subtle); }
+.pay { margin-top: .75rem; padding: .625rem; border-radius: var(--ds-radius-control); background: var(--ds-surface-sunken); color: var(--ds-ink-muted); text-align: center; font-weight: 600; }
+.note { margin-top: .75rem; font-size: .875rem; }
+.product .note { color: var(--ds-on-frame-muted); }
+[lang="my"] { font-family: var(--ds-font-head), "Noto Sans Myanmar", "Myanmar Text", "Myanmar Sangam MN", sans-serif; }
+
+/* บัญชี: ยังไม่มีสี เพราะยังไม่มีของ */
+.soon { padding-block: clamp(4rem, 9vw, 7rem); background: var(--ds-surface); color: var(--ds-ink); }
+.soon h2 + p { max-width: 38rem; margin-block: 1rem 1.75rem; color: var(--ds-ink-muted); }
+.soon .button { margin-top: 1.75rem; }
+
+.contact { padding-block: clamp(4rem, 9vw, 7rem); background: var(--ds-surface-sunken); }
+.contact .split { align-items: start; }
+.contact form { display: grid; gap: 1.75rem; }
+.contact form > p { margin-top: -1rem; color: var(--ds-ink-muted); }
+.contact .pick span { background: var(--ds-surface); }
+.field { display: grid; gap: .5rem; font-family: var(--ds-font-head); font-weight: 600; }
+.field textarea { width: 100%; padding: .75rem 1rem; border: 1px solid var(--ds-control); border-radius: var(--ds-radius-control); background: var(--ds-surface); color: inherit; font: 400 1rem/1.7 var(--ds-font-body); resize: vertical; }
+.draft { position: sticky; top: 1.5rem; }
+.draft h3 { font-size: 1.125rem; }
+.bubble { display: block; margin-top: .75rem; padding: 1rem 1.25rem; border-radius: var(--ds-radius-shell) var(--ds-radius-shell) var(--ds-radius-xs) var(--ds-radius-shell); background: var(--ds-primary); color: var(--ds-on-primary); white-space: pre-line; overflow-wrap: anywhere; }
+.send { display: flex; flex-wrap: wrap; gap: .625rem; margin-top: 1.25rem; }
+#sent:not(:empty) { margin-top: .75rem; font-weight: 600; }
+.draft .note { color: var(--ds-ink-muted); }
+
+footer { display: flex; justify-content: space-between; padding-block: 2rem; color: var(--ds-ink-muted); }
+
+@media (max-width: 58rem) {
+  .split, .flip { grid-template-columns: minmax(0, 1fr); }
+  .flip > :first-child { order: 0; }
+  .demo { max-width: 30rem; }
+  .draft { position: static; }
+}
+@media (max-width: 44rem) {
+  nav .wide { display: none; }
+  .chain { height: 192cqw; }
+  .ring:nth-child(1) { --d: 76cqw; }
+  .ring:nth-child(2) { --x: 24cqw; --y: 63cqw; --d: 76cqw; --pd: 76cqw; }
+  .ring:nth-child(3) { --x: 4cqw; --y: 128cqw; --d: 64cqw; }
+  .ring strong { font-size: 1.5rem; }
+}
